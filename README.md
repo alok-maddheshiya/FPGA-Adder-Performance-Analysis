@@ -38,5 +38,5 @@ A hardware design and benchmarking study developed in **Verilog HDL** and synthe
 ├── rtl/                  # Verilog HDL source files for adders and top modules
 ├── sim/                  # Testbenches and simulation scripts
 ├── constraints/          # Nexys A7-100T XDC pin constraint files
-├── docs/                 # Project report (DLD.pdf), schematics, and plots
+├── docs/                 # Project report, schematics, and plots
 └── README.md
