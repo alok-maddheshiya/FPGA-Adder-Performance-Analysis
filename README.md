@@ -40,8 +40,6 @@ Selected conventional adder designs at **4-bit and 8-bit** widths were synthesiz
 * Supported Xilinx Vivado synthesis, metric collection (LUTs, flip-flops, delay, power, EDP), and physical board testing on the **Nexys A7-100T** FPGA.
 * Assisted with result comparison, report documentation, and structuring this GitHub repository.
 
-*(Adjust the bullets above to match the exact modules, testbenches, or sections you personally owned.)*
-
 ## Repository Structure
 
 ```text
